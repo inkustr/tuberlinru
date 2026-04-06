@@ -1,0 +1,7 @@
+name = "Никита Филенко"
+image = "nikita.jpg"
+links = [
+    { github = "https://github.com/inkustr" },
+    { telegram = "https://t.me/nsisyphus" },
+    { linkedin = "https://www.linkedin.com/in/nikita-filenko-597167238/" }
+]
